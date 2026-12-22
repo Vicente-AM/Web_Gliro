@@ -14,7 +14,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenPrivacy, onOpenTerms }) =>
           {/* Column 1: Brand & Socials */}
           <div className="lg:col-span-1 flex flex-col items-center md:items-start">
             <a href="#inicio" className="flex gap-2 mb-6 ml-10 group">
-              <img src="/media/Logo Gliro SF.png" alt="Gliro Logo" className="h-8 object-contain scale-400" />
+              <img src="/media/Logo_Gliro_SF.png" alt="Gliro Logo" className="h-8 object-contain scale-400" />
             </a>
             <p className="text-slate-400 text-sm leading-relaxed mb-6 max-w-sm">
               Innovación en software y automatización con IA. Transformamos procesos en soluciones inteligentes y productos SaaS de alto impacto.

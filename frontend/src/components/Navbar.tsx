@@ -54,7 +54,7 @@ export const Navbar: React.FC = () => {
           "
         >
           <img
-            src="/media/Logo Gliro N SF.png"
+            src="/media/Logo_Gliro_N_SF.png"
             alt="Gliro"
             className={`
               w-auto object-contain transition-all duration-300 group-hover:opacity-90
