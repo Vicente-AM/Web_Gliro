@@ -129,7 +129,7 @@ export const portfolioData: ProjectItem[] = [
     title: "Licitracker - Inteligencia en MercadoPúblico",
     category: "SaaS · Automatización",
     categoryKey: "ecommerce",
-    image: "https://patrimonio.bienes.cl/wp-content/uploads/2022/01/IMG_4376-scaled.jpg",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80",
     results: "+400 términos monitoreados en tiempo real cada día",
     url: "https://licitracker.cl",
   },
